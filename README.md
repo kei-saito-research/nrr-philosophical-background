@@ -43,6 +43,12 @@ The bounded scholarly claims of the NRR research line are presented separately:
 
 本稿は哲学的エッセイであり、未査読です。本稿自体は新規の実証研究を報告するものではなく、NRRの実証的検証や哲学研究の包括的レビューでもありません。AIや人間への効果についての記述は、別途根拠を示したものを除き、仮説または設計上の動機です。
 
+## Image source and rights
+
+The duck–rabbit figure in [`assets/duck-rabbit-1892.png`](assets/duck-rabbit-1892.png) is the earliest known version, first published in *Fliegende Blätter* on 23 October 1892. The artist is unknown. The image is in the public domain; see the [Wikimedia Commons source and rights record](https://commons.wikimedia.org/wiki/File:Kaninchen_und_Ente.png).
+
+This public-domain image remains outside the CC BY 4.0 licensing claim for the repository's original content.
+
 ## License
 
 The original content in this repository is licensed under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).

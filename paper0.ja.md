@@ -446,6 +446,10 @@ A≠A≈A。
 
 ### 4.6 アヒルとウサギ
 
+![アヒルとウサギの多義図形](assets/duck-rabbit-1892.png)
+
+*アヒルとウサギの多義図形。『Fliegende Blätter』1892年10月23日号に初出。作者不詳、パブリックドメイン。[出典・権利情報](https://commons.wikimedia.org/wiki/File:Kaninchen_und_Ente.png)。*
+
 アヒルとウサギの両方に見える図がある。
 ある角度から見ればアヒルに、別の角度から見ればウサギに見える。
 

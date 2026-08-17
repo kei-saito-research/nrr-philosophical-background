@@ -445,6 +445,10 @@ The jōdan-sei use of language preserves room for non-fixation.
 
 ### 4.6 The duck and the rabbit
 
+![The duck–rabbit ambiguous figure](assets/duck-rabbit-1892.png)
+
+*The duck–rabbit ambiguous figure, first published in* Fliegende Blätter *on 23 October 1892. Artist unknown; public domain. [Source and rights information](https://commons.wikimedia.org/wiki/File:Kaninchen_und_Ente.png).*
+
 There is a figure that can be seen as either a duck or a rabbit.
 Seen from one angle it is a duck, from another it is a rabbit.
 
