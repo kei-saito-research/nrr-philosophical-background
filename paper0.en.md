@@ -280,6 +280,8 @@ Third, rule-based identity.
 This means: under some purpose or rule, may they be treated as the same?
 In the formula A=A, the left and right A's are physically different, but under symbolic rules they are treated as the same A.
 
+Depending on the rule, even different symbols may be treated as the same thing, as in A = B.
+
 So what holds in A=A is not physical identity.
 It is mainly formal identity and rule-based identity.
 
@@ -348,7 +350,7 @@ But it holds as an operation that leaves differences out.
 
 A≠A≈A.
 
-This structure connects directly to the *jōdan-sei* of language, which we will see in the next chapter.
+This structure connects directly to the *jōdan-sei* (冗談性, roughly “joke-like potential”) of language, which we will see in the next chapter.
 
 **Related points of contact—not claims of equivalence or intellectual lineage:** Heraclitus / the river fragment. Derrida / *différance*.
 
@@ -458,8 +460,8 @@ It is also possible to attend to the lines and empty space without immediately p
 
 This is close to the jōdan-sei use of language.
 
-The moment you decide "this is A," "non-A" vanishes.
-If you use "A" without deciding it is "A" or "non-A," both remain at once.
+The moment you decide "this is A," "non-A" becomes harder to see.
+If you use "A" without deciding it is "A" or "non-A," multiple readings can remain available.
 
 Not deciding is what makes holding possible.
 
@@ -488,7 +490,7 @@ For example, any of the following can be an entry point:
 - Understanding that nothing beyond "there is" can be determined (Chapter 1)
 - Noticing the uniqueness of viewpoint (Chapter 2)
 - Understanding that nothing is truly cut apart (Chapter 9)
-- Understanding that all possibilities have equally much value, and equally little value (Chapter 9)
+- Understanding that possibilities considered before a criterion, context, or purpose is set should be viewed without privileging any one of them in advance (Chapter 9)
 
 And so on.
 
@@ -1082,7 +1084,7 @@ The next chapter describes the structure of the world that becomes visible from 
 
 # [V] What Becomes Visible from Here
 
-## Chapter 9: The absence of hierarchy, mutual inclusion, and coexistence
+## Chapter 9: The Absence of a Position-Free Hierarchy, mutual inclusion, and coexistence
 
 ### 9.1 No position-free hierarchy
 
@@ -1106,7 +1108,7 @@ And fixation does not stop the world itself; it is a provisional fixation for us
 So comparison too is not an absolute judgment.
 It is an operation that decides, under some standard, what to count as same and what to count as different, for now.
 
-### 9.3 No absolute rightness
+### 9.3 The Problem with Treating Rightness as Absolute
 
 Comparison itself is not bad.
 
@@ -1128,7 +1130,7 @@ Not absolutizing it is the practical value of having no hierarchy.
 
 ### 9.4 The array of possibilities
 
-If there is no hierarchy, all possibilities sit in parallel.
+If there is no position-free hierarchy, possibilities considered before a criterion, context, or purpose is set stand in parallel.
 
 We call this "the array of possibilities."
 
@@ -1218,7 +1220,7 @@ This is the attitude of not choosing.
 
 ### 9.8 Summary of this chapter
 
-Chapter 9 stated the absence of hierarchy, mutual inclusion, complete connection, and co-holding.
+Chapter 9 stated the absence of position-free hierarchy, mutual inclusion, complete connection, and co-holding.
 
 These are not separate structures.
 They are different sides of the same structure, drawn out from the uniqueness of position and from *jōdan-sei*.

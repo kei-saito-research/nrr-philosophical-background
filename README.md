@@ -49,6 +49,17 @@ The duck–rabbit figure in [`assets/duck-rabbit-1892.png`](assets/duck-rabbit-1
 
 This public-domain image remains outside the CC BY 4.0 licensing claim for the repository's original content.
 
+## Companion Essays / 関連エッセー
+
+### Companion Essay 1
+
+- [English: *The Intelligence Not to Decide Too Soon*](essays/intelligence-not-to-decide-too-soon.en.md)
+- [日本語：『決め急がない知性』](essays/intelligence-not-to-decide-too-soon.ja.md)
+
+Companion Essay 1 and Paper 0 are unreviewed philosophical essays. They provide philosophical background and do not present or modify the empirical or technical claims of NRR-Core or NRR-Phi.
+
+Companion Essay 1とPaper 0はいずれも未査読の哲学エッセーです。哲学的背景を提示するものであり、NRR-CoreまたはNRR-Phiの実証的・技術的主張を提示・変更するものではありません。
+
 ## License
 
 The original content in this repository is licensed under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).
