@@ -53,8 +53,8 @@ This public-domain image remains outside the CC BY 4.0 licensing claim for the r
 
 ### Companion Essay 1
 
-- [English: *The Intelligence Not to Decide Too Soon*](essays/intelligence-not-to-decide-too-soon.en.md)
-- [日本語：『決め急がない知性』](essays/intelligence-not-to-decide-too-soon.ja.md)
+- [English: *When Smart AI Decides Too Soon*](essays/when-smart-ai-decides-too-soon.en.md)
+- [日本語：『決め急がない知性』](essays/when-smart-ai-decides-too-soon.ja.md)
 
 Companion Essay 1 and Paper 0 are unreviewed philosophical essays. They provide philosophical background and do not present or modify the empirical or technical claims of NRR-Core or NRR-Phi.
 

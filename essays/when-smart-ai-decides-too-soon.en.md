@@ -1,4 +1,4 @@
-# The Intelligence Not to Decide Too Soon
+# When Smart AI Decides Too Soon
 
 ## The Fluidity of Language and AI Judgment
 
